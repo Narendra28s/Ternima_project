@@ -1,4 +1,4 @@
-// In this small project , we will create a simple bank management system using singly linked  or file system list in C++
+// In this small project , we will create a simple bank management system using singly linked list or file system  in C++
 
 #include<iostream>
 #include<fstream>
